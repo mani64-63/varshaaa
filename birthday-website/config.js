@@ -1,6 +1,6 @@
 // Edit these, then re-zip / re-upload.
 window.CFG = {
-  unlock: "2026-12-22T00:00:00", // countdown ends here ("" = no countdown). Test with index.html?preview
+  unlock: "2026-12-31T00:00:00", // countdown ends here ("" = no countdown). Test with index.html?preview
   voice: "audio/wish.m4a",       // plays when the candles are blown out
   notes: ["The first photo you sent me 🥹","Most beautiful, no debate ✨","That close friends story ⭐","You, on top of the world 🎡"], // back of each photo
   reasons: ["You change my mood so fast 🫠","Late night talks with you are the best 🌙","One phone call from you makes a normal day special 📞","You came unexpectedly and became so important 💗","You are the most special person in my life ✨"],
